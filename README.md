@@ -2,7 +2,8 @@
 
 Deployment of the supplied React/Vite frontend, Node.js/Express API and PostgreSQL application on portable Kubernetes, with Prometheus and Grafana.
 
-- Student: Deepak Singh (university roll number pending confirmation before public disclosure).
+- Student: Deepak
+- University roll number: 202401100300092
 - Fork: https://github.com/Deepakchwdhry/SSED-ESE-Set-A
 - Implementation branch: `feat/bookstore-deployment-monitoring` (the fork's default `main` retains the starter until reviewed).
 - Original assignment, preserved verbatim: [docs/ASSIGNMENT.md](docs/ASSIGNMENT.md).

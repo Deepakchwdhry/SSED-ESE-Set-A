@@ -1,7 +1,7 @@
 ## Student details
 
-- Name: Deepak Singh
-- University roll number: **Awaiting student confirmation and consent for public disclosure**
+- Name: Deepak
+- University roll number: 202401100300092
 - Assignment: SSED (AI316B), Set A — Online Bookstore Kubernetes deployment and monitoring
 
 ## Deployment
@@ -31,4 +31,4 @@ Actual results and timestamps are indexed in `evidence/README.md`. The backend a
 
 This is an AI-assisted educational single-node deployment, not production HA hosting. Demo orders are intentionally nonpersistent, matching the starter contract. Local loopback URLs require the cluster and port-forwards to be running on the demonstration machine. No credentials are committed. Moodle submission has not been performed.
 
-**This document is a review draft, not an open Pull Request. Do not post until the student approves the body, confirms the roll number, and resolves registry access for grading.**
+**This document is a review draft, not an open Pull Request. Student identity is confirmed. Do not post until the student approves the final body and resolves registry access for grading.**
