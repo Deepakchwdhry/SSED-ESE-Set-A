@@ -10,7 +10,7 @@
 - Application: http://127.0.0.1:8080 (local port-forward; not a public hosted URL).
 - Prometheus: http://127.0.0.1:9090.
 - Grafana: http://127.0.0.1:3002, authenticated.
-- Registry: GHCR backend/frontend images tagged `ese-v1`; registry digest/readback evidence is included. Packages currently require authenticated access; public visibility is pending owner browser access.
+- Registry: public GHCR images `ghcr.io/deepakchwdhry/ssed-bookstore-backend:ese-v1` and `ghcr.io/deepakchwdhry/ssed-bookstore-frontend:ese-v1`. Anonymous Docker pulls passed for both; exact digests and output are in `evidence/public-registry-verification.json`.
 
 ## Completed implementation
 
@@ -31,4 +31,4 @@ Actual results and timestamps are indexed in `evidence/README.md`. The backend a
 
 This is an AI-assisted educational single-node deployment, not production HA hosting. Demo orders are intentionally nonpersistent, matching the starter contract. Local loopback URLs require the cluster and port-forwards to be running on the demonstration machine. No credentials are committed. Moodle submission has not been performed.
 
-**This document is a review draft, not an open Pull Request. Student identity is confirmed. Do not post until the student approves the final body and resolves registry access for grading.**
+**This document is a review draft, not an open Pull Request. Student identity and public registry access are confirmed. Awaiting student approval of the final PR body.**

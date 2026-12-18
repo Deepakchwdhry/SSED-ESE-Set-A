@@ -1,10 +1,10 @@
 {
-  "timestamp_utc": "2026-12-18T05:02:52Z",
+  "timestamp_utc": "2026-12-18T05:40:39Z",
   "images": [
     {
       "image": "ghcr.io/deepakchwdhry/ssed-bookstore-backend:ese-v1",
       "package_url": "https://github.com/users/Deepakchwdhry/packages/container/package/ssed-bookstore-backend",
-      "visibility": "private",
+      "visibility": "public",
       "registry_digest": "sha256:e16813772df9e5b6a41f5bed4353424beab3360360024c14ea2c4a2233f7d301",
       "manifest": {
         "mediaType": "application/vnd.oci.image.manifest.v1+json",
@@ -61,7 +61,7 @@
     {
       "image": "ghcr.io/deepakchwdhry/ssed-bookstore-frontend:ese-v1",
       "package_url": "https://github.com/users/Deepakchwdhry/packages/container/package/ssed-bookstore-frontend",
-      "visibility": "private",
+      "visibility": "public",
       "registry_digest": "sha256:fb8ce0ace674ddd3e2328e70a30e81c715b81f6c517ee4c86df1e69f51e2217b",
       "manifest": {
         "mediaType": "application/vnd.oci.image.manifest.v1+json",

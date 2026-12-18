@@ -71,9 +71,12 @@ If changing the owner/tag, update both image fields in `k8s/05-backend.yaml` and
 
 ## Deploy Q1
 
-**Registry access:** both images were pushed and their manifests/digests read back from GHCR. The packages currently have **private** visibility; anonymous pulls will fail. An authorized account needs package read access, or the owner must change each package to Public in GitHub package settings before sharing with an unauthenticated grader. The local run used matching preloaded images to work around Kind/Docker Hub rate limits; this is not evidence of anonymous registry access.
+**Registry access:** both GHCR packages are **public**. Anonymous `docker pull` succeeded for both images using a separate empty Docker configuration with no saved credentials; exact output and digests are in `evidence/public-registry-verification.json`. No registry login or image-pull Secret is required for the supplied public images. The initial local cluster run preloaded matching images to work around registry rate limits; anonymous registry access was verified separately after publication.
 
-For authenticated Kubernetes pulls, after creating the namespace and local Secrets:
+<details>
+<summary>Optional only: authenticated pulls if you rebuild under a private registry/package</summary>
+
+Skip this section for the supplied public images. If using your own private packages, first create the namespace and local Secrets:
 
 ```bash
 export KUBECONFIG="$PWD/.local/kubeconfig"
@@ -88,7 +91,9 @@ bash scripts/auth-registry.sh
 
 The script creates a standard `kubernetes.io/dockerconfigjson` Secret and sets `imagePullSecrets` on this lab namespace's default ServiceAccount. Neither that Secret nor the local Docker config is published. Do not use a credential helper-only config that contains no actual registry auth.
 
-Then deploy:
+</details>
+
+Deploy the public images (no registry login required):
 
 ```bash
 python3 scripts/create-secrets.py

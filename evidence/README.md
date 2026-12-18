@@ -4,7 +4,9 @@ These files contain actual local execution results, not fabricated telemetry. Ti
 
 ## Q1
 
-- `registry-verification.json`: authenticated readback of both pushed GHCR package versions and registry manifests. Records exact digests and **private** visibility; it does not assert anonymous pull access.
+- `registry-verification.json`: current readback of both pushed GHCR package versions and registry manifests; records exact digests and **public** visibility.
+- `public-registry-verification.json`: both anonymous `docker pull` commands returned exit code 0 using an empty isolated Docker config, with no saved registry credentials. Images were already cached locally, and Docker verified each remote digest as up to date; this is not a claim of downloading uncached layers.
+- `registry-initial-private.json`: historical package/manifests snapshot before the owner made both packages public. It is retained transparently and is not the final visibility state.
 - `q1-verification.json`: catalogue HTTP 200 and demo order HTTP 201 through frontend nginx; an inserted catalogue book survived PostgreSQL Pod replacement, with different before/after Pod UIDs and the PVC retained. Captures Pods, Services and Bound PVCs.
 - `final-state.json`: final six Ready Pods, three Bound PVCs, backend UID/GID 1000, current Services and disabled controlled-error endpoint (HTTP 404).
 - `backend-metrics.txt`: actual backend `/metrics` output with HTTP counters and process metrics.
