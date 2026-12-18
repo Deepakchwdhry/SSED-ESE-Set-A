@@ -31,4 +31,4 @@ Actual results and timestamps are indexed in `evidence/README.md`. The backend a
 
 This is an AI-assisted educational single-node deployment, not production HA hosting. Demo orders are intentionally nonpersistent, matching the starter contract. Local loopback URLs require the cluster and port-forwards to be running on the demonstration machine. No credentials are committed. Moodle submission has not been performed.
 
-**This document is a review draft, not an open Pull Request. Student identity and public registry access are confirmed. Awaiting student approval of the final PR body.**
+**Posted with student approval:** https://github.com/atindeRR/SSED-ESE-Set-A/pull/129. Student identity and public registry access are confirmed. The review-notice footer was excluded from the posted PR body.

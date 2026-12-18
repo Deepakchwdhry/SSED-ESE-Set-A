@@ -7,7 +7,8 @@ Deployment of the supplied React/Vite frontend, Node.js/Express API and PostgreS
 - Fork: https://github.com/Deepakchwdhry/SSED-ESE-Set-A
 - Implementation branch: `feat/bookstore-deployment-monitoring` (the fork's default `main` retains the starter until reviewed).
 - Original assignment, preserved verbatim: [docs/ASSIGNMENT.md](docs/ASSIGNMENT.md).
-- Submission PR: pending student review and approval. This is not a completed Moodle submission.
+- Submission PR: https://github.com/atindeRR/SSED-ESE-Set-A/pull/129 (open; not merged).
+- Moodle upload: not performed; submit the fork/branch URL, PR URL, source/configuration archive and evidence to the course assignment.
 
 ## Architecture
 
